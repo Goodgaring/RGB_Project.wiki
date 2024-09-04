@@ -1,0 +1,1 @@
+signature pad github 에서 찾아본 코드인데 resizeCanvas() function 을 참고하면 좋을것 같습니다.
