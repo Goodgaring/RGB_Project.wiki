@@ -6,7 +6,7 @@ https://github.com/szimek/signature_pad/blob/master/docs/js/app.js#L24-L27
 그렇게 위치/크기가 변할때마다 
 
 `
-# 창 크기 변동시 resizeCanvas() 를 실행
+// 창 크기 변동시 resizeCanvas() 를 실행
 window.addEventListener('resize', resizeCanvas);
 resizeCanvas();
 `
